@@ -1,7 +1,11 @@
 '''
 In a movie festival n movies will be shown. 
-You know the starting and ending time of each movie. \
+You know the starting and ending time of each movie. 
 What is the maximum number of movies you can watch entirely?
+
+**GOAL IS 
+--MINIMIZE COMPLETION TIME(ENDING TIME)
+---SORTING ARRAY BY THE BASIS OF ENDING TIME
 '''
 import sys
 input=sys.stdin.readline
